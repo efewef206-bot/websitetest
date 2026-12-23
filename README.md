@@ -17,7 +17,7 @@ A lightweight Flask login portal with a mock cybersecurity test dashboard.
 ## Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/rat-portal.git
-cd rat-portal
+git clone https://github.com/efewef206-bot/websitetest.git
+cd websitetest
 pip install -r requirements.txt
 python app.py
